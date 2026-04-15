@@ -1,0 +1,9 @@
+com\loreweaver\decorator\TraitTest.class
+com\loreweaver\event\EventBusTest$1.class
+com\loreweaver\event\EventBusTest$3.class
+com\loreweaver\factory\WorldFactoryTest.class
+com\loreweaver\integration\SimulationIT.class
+com\loreweaver\state\WorldStateTest.class
+com\loreweaver\event\EventBusTest.class
+com\loreweaver\strategy\StrategyTest.class
+com\loreweaver\event\EventBusTest$2.class

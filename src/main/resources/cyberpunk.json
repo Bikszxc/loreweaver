@@ -1,0 +1,43 @@
+{
+  "world_name": "NeoMeridian 2099",
+  "genre": "cyberpunk",
+  "regions": [
+    {"id": "r_downtown", "name": "Downtown Core", "terrain": "URBAN", "adjacent": ["r_docks", "r_neondistrict"]},
+    {"id": "r_docks", "name": "Industrial Docks", "terrain": "COASTAL", "adjacent": ["r_downtown", "r_wastes"]},
+    {"id": "r_neondistrict", "name": "Neon District", "terrain": "URBAN", "adjacent": ["r_downtown", "r_undercity"]},
+    {"id": "r_undercity", "name": "Undercity", "terrain": "RUINS", "adjacent": ["r_neondistrict", "r_wastes"]},
+    {"id": "r_wastes", "name": "The Wastes", "terrain": "DESERT", "adjacent": ["r_docks", "r_undercity"]}
+  ],
+  "entities": [
+    {"type": "npc", "name": "CEO Viktor Crane", "role": "ruler", "region_id": "r_downtown", "strategy": "regent", "attributes": {"intelligence": 90, "charisma": 70}},
+    {"type": "npc", "name": "Zero Day", "role": "hacker", "region_id": "r_neondistrict", "strategy": "cyberpunk_hacker", "attributes": {"intelligence": 95, "speed": 80, "perception": 85}},
+    {"type": "npc", "name": "Nyx Shadowrunner", "role": "spy", "region_id": "r_undercity", "strategy": "spy", "attributes": {"speed": 90, "perception": 85}},
+    {"type": "npc", "name": "Rex 'Ironjaw' Martinez", "role": "enforcer", "region_id": "r_docks", "strategy": "warchief", "attributes": {"strength": 90, "endurance": 80}},
+    {"type": "npc", "name": "Dr. Elysium", "role": "scientist", "region_id": "r_downtown", "strategy": "scholar", "attributes": {"intelligence": 95, "perception": 70}},
+    {"type": "npc", "name": "Merchant Queen Xiao", "role": "merchant", "region_id": "r_neondistrict", "strategy": "greedy_merchant", "attributes": {"charisma": 90, "intelligence": 80}},
+    {"type": "npc", "name": "Preacher Byte", "role": "prophet", "region_id": "r_undercity", "strategy": "prophet", "attributes": {"charisma": 85, "magic": 60}},
+    {"type": "npc", "name": "Kestrel the Fixer", "role": "diplomat", "region_id": "r_neondistrict", "strategy": "diplomat", "attributes": {"charisma": 85, "intelligence": 75}},
+    {"type": "npc", "name": "Rust", "role": "survivalist", "region_id": "r_wastes", "strategy": "survivalist", "attributes": {"endurance": 90, "perception": 75}},
+    {"type": "npc", "name": "Ghost", "role": "nomad", "region_id": "r_wastes", "strategy": "nomad", "attributes": {"speed": 85, "perception": 80}},
+    {"type": "npc", "name": "Viper", "role": "assassin", "region_id": "r_undercity", "strategy": "vendetta", "attributes": {"speed": 90, "strength": 70}},
+    {"type": "npc", "name": "Patch", "role": "scavenger", "region_id": "r_wastes", "strategy": "scavenger", "attributes": {"perception": 85, "speed": 70}},
+    {"type": "settlement", "name": "Crane Tower", "region_id": "r_downtown", "population": 10000, "max_population": 50000},
+    {"type": "settlement", "name": "Neon Bazaar", "region_id": "r_neondistrict", "population": 5000, "max_population": 20000},
+    {"type": "settlement", "name": "Dock District Hub", "region_id": "r_docks", "population": 3000, "max_population": 10000},
+    {"type": "settlement", "name": "The Warren", "region_id": "r_undercity", "population": 2000, "max_population": 8000},
+    {"type": "resource_node", "name": "Server Farm Alpha", "region_id": "r_downtown", "resource_type": "gold", "max_yield": 500},
+    {"type": "resource_node", "name": "Shipping Container Cache", "region_id": "r_docks", "resource_type": "iron", "max_yield": 300},
+    {"type": "resource_node", "name": "Waste Reclamation Plant", "region_id": "r_wastes", "resource_type": "food", "max_yield": 200},
+    {"type": "resource_node", "name": "Black Market Stash", "region_id": "r_undercity", "resource_type": "herbs", "max_yield": 100},
+    {"type": "artifact", "name": "The Skeleton Key", "region_id": "r_neondistrict", "artifact_class": "relic", "cursed": false, "legendary": true},
+    {"type": "artifact", "name": "Neural Virus MK-7", "region_id": "r_undercity", "artifact_class": "weapon", "cursed": true, "legendary": false},
+    {"type": "wildlife", "name": "Sewer Rat Swarm", "species": "rat", "region_id": "r_undercity", "predator": false, "pack_size": 50},
+    {"type": "wildlife", "name": "Wasteland Coyote Pack", "species": "coyote", "region_id": "r_wastes", "predator": true, "pack_size": 6}
+  ],
+  "factions": [
+    {"id": "f_crane_corp", "name": "Crane Corporation", "hierarchy": "MONARCHY", "member_ids": ["CEO Viktor Crane", "Dr. Elysium"]},
+    {"id": "f_underground", "name": "The Underground", "hierarchy": "ANARCHIST", "member_ids": ["Zero Day", "Nyx Shadowrunner", "Preacher Byte"]},
+    {"id": "f_docks_syndicate", "name": "Docks Syndicate", "hierarchy": "MILITARY", "member_ids": ["Rex 'Ironjaw' Martinez"]},
+    {"id": "f_neon_trade", "name": "Neon Trade Collective", "hierarchy": "COUNCIL", "member_ids": ["Merchant Queen Xiao", "Kestrel the Fixer"]}
+  ]
+}

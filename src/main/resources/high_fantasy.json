@@ -1,0 +1,109 @@
+{
+  "world_name": "The Realm of Valdris",
+  "genre": "high_fantasy",
+  "regions": [
+    {"id": "r_silverwood", "name": "Silverwood", "terrain": "FOREST", "adjacent": ["r_irongate", "r_sunspire", "r_frostpeak"]},
+    {"id": "r_irongate", "name": "Irongate", "terrain": "MOUNTAINS", "adjacent": ["r_silverwood", "r_ashlands", "r_sunspire"]},
+    {"id": "r_sunspire", "name": "Sunspire", "terrain": "PLAINS", "adjacent": ["r_silverwood", "r_irongate", "r_marshdeep", "r_goldmere"]},
+    {"id": "r_ashlands", "name": "The Ashlands", "terrain": "VOLCANIC", "adjacent": ["r_irongate", "r_marshdeep"]},
+    {"id": "r_marshdeep", "name": "Marshdeep", "terrain": "SWAMP", "adjacent": ["r_sunspire", "r_ashlands", "r_goldmere"]},
+    {"id": "r_frostpeak", "name": "Frostpeak Highlands", "terrain": "TUNDRA", "adjacent": ["r_silverwood", "r_irongate"]},
+    {"id": "r_goldmere", "name": "Goldmere Coast", "terrain": "COASTAL", "adjacent": ["r_sunspire", "r_marshdeep"]}
+  ],
+  "entities": [
+    {"type": "npc", "name": "King Aldric the Bold", "role": "ruler", "region_id": "r_sunspire", "strategy": "regent", "attributes": {"strength": 60, "intelligence": 70, "charisma": 80, "endurance": 55}},
+    {"type": "npc", "name": "Queen Isolde of Valdris", "role": "ruler", "region_id": "r_sunspire", "strategy": "diplomat", "attributes": {"charisma": 85, "intelligence": 80, "perception": 65}},
+    {"type": "npc", "name": "Seraphina Dawnweaver", "role": "prophet", "region_id": "r_silverwood", "strategy": "prophet", "attributes": {"intelligence": 90, "charisma": 75, "magic": 85}},
+    {"type": "npc", "name": "Grimjaw the Warchief", "role": "warrior", "region_id": "r_ashlands", "strategy": "warchief", "attributes": {"strength": 95, "endurance": 80, "speed": 60}},
+    {"type": "npc", "name": "Lysandra Shadowmend", "role": "spy", "region_id": "r_irongate", "strategy": "spy", "attributes": {"perception": 90, "speed": 80, "intelligence": 75}},
+    {"type": "npc", "name": "Thorvald Goldhand", "role": "merchant", "region_id": "r_sunspire", "strategy": "greedy_merchant", "attributes": {"charisma": 85, "intelligence": 70}},
+    {"type": "npc", "name": "Elara the Wanderer", "role": "nomad", "region_id": "r_marshdeep", "strategy": "nomad", "attributes": {"speed": 80, "perception": 75, "endurance": 70}},
+    {"type": "npc", "name": "Mordecai Ashblood", "role": "warlock", "region_id": "r_ashlands", "strategy": "vendetta", "attributes": {"magic": 90, "intelligence": 80}},
+    {"type": "npc", "name": "Sister Freya", "role": "diplomat", "region_id": "r_sunspire", "strategy": "diplomat", "attributes": {"charisma": 90, "intelligence": 75}},
+    {"type": "npc", "name": "Ragnar Stoneforge", "role": "scholar", "region_id": "r_irongate", "strategy": "scholar", "attributes": {"intelligence": 95, "perception": 70}},
+    {"type": "npc", "name": "Fenn the Scavenger", "role": "scavenger", "region_id": "r_marshdeep", "strategy": "scavenger", "attributes": {"perception": 80, "speed": 75}},
+    {"type": "npc", "name": "Kira Wildsong", "role": "survivalist", "region_id": "r_silverwood", "strategy": "survivalist", "attributes": {"endurance": 85, "perception": 80}},
+    {"type": "npc", "name": "Baron Thorne", "role": "ruler", "region_id": "r_irongate", "strategy": "regent", "attributes": {"intelligence": 70, "charisma": 65, "strength": 55}},
+    {"type": "npc", "name": "Vex Nightwhisper", "role": "spy", "region_id": "r_goldmere", "strategy": "spy", "attributes": {"perception": 85, "speed": 90, "intelligence": 70, "charisma": 40}},
+    {"type": "npc", "name": "Orin Frostbeard", "role": "warrior", "region_id": "r_frostpeak", "strategy": "warchief", "attributes": {"strength": 85, "endurance": 90, "speed": 40}},
+    {"type": "npc", "name": "Selene Tidecaller", "role": "prophet", "region_id": "r_goldmere", "strategy": "prophet", "attributes": {"intelligence": 80, "charisma": 70, "magic": 90, "perception": 85}},
+    {"type": "npc", "name": "Draven Blackthorn", "role": "warrior", "region_id": "r_ashlands", "strategy": "vendetta", "attributes": {"strength": 90, "speed": 70, "endurance": 75}},
+    {"type": "npc", "name": "Magistra Helene", "role": "scholar", "region_id": "r_sunspire", "strategy": "scholar", "attributes": {"intelligence": 92, "perception": 85, "charisma": 65}},
+    {"type": "npc", "name": "Tormund the Exile", "role": "nomad", "region_id": "r_frostpeak", "strategy": "survivalist", "attributes": {"endurance": 90, "strength": 70, "perception": 65}},
+    {"type": "npc", "name": "Yara Goldsail", "role": "merchant", "region_id": "r_goldmere", "strategy": "greedy_merchant", "attributes": {"charisma": 80, "intelligence": 75, "perception": 60}},
+    {"type": "npc", "name": "Zephyr the Swift", "role": "scavenger", "region_id": "r_silverwood", "strategy": "scavenger", "attributes": {"speed": 95, "perception": 85, "endurance": 60}},
+    {"type": "npc", "name": "Calliope Hearthstone", "role": "diplomat", "region_id": "r_irongate", "strategy": "diplomat", "attributes": {"charisma": 88, "intelligence": 72, "perception": 60}},
+    {"type": "npc", "name": "Grul the Unyielding", "role": "warrior", "region_id": "r_irongate", "strategy": "warchief", "attributes": {"strength": 92, "endurance": 85, "speed": 45}},
+    {"type": "npc", "name": "Widow Maren", "role": "prophet", "region_id": "r_marshdeep", "strategy": "prophet", "attributes": {"intelligence": 78, "perception": 90, "magic": 80, "charisma": 55}},
+    {"type": "npc", "name": "Rook Ironsides", "role": "warrior", "region_id": "r_frostpeak", "strategy": "survivalist", "attributes": {"strength": 80, "endurance": 88, "perception": 60}},
+    {"type": "npc", "name": "Anya Brightwater", "role": "merchant", "region_id": "r_sunspire", "strategy": "greedy_merchant", "attributes": {"charisma": 78, "intelligence": 68, "perception": 55}},
+    {"type": "npc", "name": "Shade of Korrath", "role": "warlock", "region_id": "r_marshdeep", "strategy": "vendetta", "attributes": {"magic": 95, "intelligence": 85, "charisma": 30}},
+    {"type": "npc", "name": "Captain Darrius Vane", "role": "warrior", "region_id": "r_goldmere", "strategy": "warchief", "attributes": {"strength": 75, "charisma": 70, "speed": 65, "endurance": 70}},
+    {"type": "npc", "name": "Mira the Herbalist", "role": "scholar", "region_id": "r_marshdeep", "strategy": "scholar", "attributes": {"intelligence": 80, "perception": 88, "charisma": 50}},
+    {"type": "npc", "name": "Brother Caspian", "role": "diplomat", "region_id": "r_frostpeak", "strategy": "diplomat", "attributes": {"charisma": 82, "intelligence": 70, "endurance": 75}},
+
+    {"type": "settlement", "name": "Sunspire City", "region_id": "r_sunspire", "population": 500, "max_population": 2000},
+    {"type": "settlement", "name": "Irongate Fortress", "region_id": "r_irongate", "population": 300, "max_population": 800},
+    {"type": "settlement", "name": "Silverwood Village", "region_id": "r_silverwood", "population": 150, "max_population": 400},
+    {"type": "settlement", "name": "Ashkeep", "region_id": "r_ashlands", "population": 80, "max_population": 200},
+    {"type": "settlement", "name": "Frosthold", "region_id": "r_frostpeak", "population": 120, "max_population": 350},
+    {"type": "settlement", "name": "Port Goldmere", "region_id": "r_goldmere", "population": 400, "max_population": 1200},
+    {"type": "settlement", "name": "Marshdeep Haven", "region_id": "r_marshdeep", "population": 60, "max_population": 150},
+
+    {"type": "resource_node", "name": "Iron Vein of Karst", "region_id": "r_irongate", "resource_type": "iron", "max_yield": 200},
+    {"type": "resource_node", "name": "Silverwood Timber", "region_id": "r_silverwood", "resource_type": "wood", "max_yield": 300},
+    {"type": "resource_node", "name": "Sunspire Farmlands", "region_id": "r_sunspire", "resource_type": "food", "max_yield": 500},
+    {"type": "resource_node", "name": "Ashfire Gemstone Deposits", "region_id": "r_ashlands", "resource_type": "gems", "max_yield": 100},
+    {"type": "resource_node", "name": "Marshdeep Herbs", "region_id": "r_marshdeep", "resource_type": "herbs", "max_yield": 150},
+    {"type": "resource_node", "name": "Frostpeak Gold Mine", "region_id": "r_frostpeak", "resource_type": "gold", "max_yield": 80},
+    {"type": "resource_node", "name": "Goldmere Fishery", "region_id": "r_goldmere", "resource_type": "food", "max_yield": 350},
+    {"type": "resource_node", "name": "Ancient Stonequarry", "region_id": "r_irongate", "resource_type": "stone", "max_yield": 250},
+
+    {"type": "artifact", "name": "Blade of the Fallen King", "region_id": "r_sunspire", "artifact_class": "weapon", "cursed": true, "legendary": true},
+    {"type": "artifact", "name": "Crown of Valdris", "region_id": "r_irongate", "artifact_class": "relic", "cursed": false, "legendary": true},
+    {"type": "artifact", "name": "The Whispering Tome", "region_id": "r_silverwood", "artifact_class": "tome", "cursed": true, "legendary": false},
+    {"type": "artifact", "name": "Frostfire Amulet", "region_id": "r_frostpeak", "artifact_class": "relic", "cursed": false, "legendary": true},
+    {"type": "artifact", "name": "The Tidebreaker Trident", "region_id": "r_goldmere", "artifact_class": "weapon", "cursed": false, "legendary": true},
+
+    {"type": "wildlife", "name": "Shadow Wolf Pack Alpha", "species": "wolf", "region_id": "r_silverwood", "predator": true, "pack_size": 8},
+    {"type": "wildlife", "name": "Ashland Drake", "species": "dragon", "region_id": "r_ashlands", "predator": true, "pack_size": 1},
+    {"type": "wildlife", "name": "Marsh Deer Herd", "species": "deer", "region_id": "r_marshdeep", "predator": false, "pack_size": 15},
+    {"type": "wildlife", "name": "Frostpeak Eagle", "species": "eagle", "region_id": "r_frostpeak", "predator": true, "pack_size": 3},
+    {"type": "wildlife", "name": "Goldmere Kraken", "species": "kraken", "region_id": "r_goldmere", "predator": true, "pack_size": 1},
+    {"type": "wildlife", "name": "Irongate Mountain Goat Herd", "species": "goat", "region_id": "r_irongate", "predator": false, "pack_size": 20}
+  ],
+  "factions": [
+    {"id": "f_crown", "name": "The Crown of Sunspire", "hierarchy": "MONARCHY", "member_ids": ["King Aldric the Bold", "Queen Isolde of Valdris", "Sister Freya", "Thorvald Goldhand", "Anya Brightwater", "Magistra Helene"]},
+    {"id": "f_ironfist", "name": "The Ironfist Brotherhood", "hierarchy": "MILITARY", "member_ids": ["Baron Thorne", "Ragnar Stoneforge", "Lysandra Shadowmend", "Grul the Unyielding", "Calliope Hearthstone"]},
+    {"id": "f_ashcult", "name": "The Ashblood Covenant", "hierarchy": "THEOCRACY", "member_ids": ["Mordecai Ashblood", "Grimjaw the Warchief", "Draven Blackthorn", "Shade of Korrath"]},
+    {"id": "f_wildkin", "name": "The Wildkin Circle", "hierarchy": "COUNCIL", "member_ids": ["Seraphina Dawnweaver", "Kira Wildsong", "Elara the Wanderer", "Zephyr the Swift"]},
+    {"id": "f_frostguard", "name": "The Frostguard", "hierarchy": "MILITARY", "member_ids": ["Orin Frostbeard", "Tormund the Exile", "Rook Ironsides", "Brother Caspian"]},
+    {"id": "f_tidecourt", "name": "The Tidecourt of Goldmere", "hierarchy": "COUNCIL", "member_ids": ["Selene Tidecaller", "Yara Goldsail", "Vex Nightwhisper", "Captain Darrius Vane"]}
+  ],
+  "prophecies": [
+    {
+      "id": "p_sunfall",
+      "name": "The Prophecy of the Sunfall",
+      "issuer": "Seraphina Dawnweaver",
+      "condition": "When the Crown of Valdris and Blade of the Fallen King rest in the same region, the age of kings shall end.",
+      "fulfillment_state": "CATASTROPHIC",
+      "subversion_state": "GOLDEN_AGE"
+    },
+    {
+      "id": "p_frostfire",
+      "name": "The Frostfire Convergence",
+      "issuer": "Widow Maren",
+      "condition": "When the frozen highlands and the burning wastes share an alliance, a new age shall dawn.",
+      "fulfillment_state": "AGE_OF_MYTH",
+      "subversion_state": "WAR"
+    },
+    {
+      "id": "p_tide_returns",
+      "name": "The Tide Returns",
+      "issuer": "Selene Tidecaller",
+      "condition": "When the seas reclaim what was taken, the exiled shall inherit the world.",
+      "fulfillment_state": "GOLDEN_EXILE",
+      "subversion_state": "NORMAL"
+    }
+  ]
+}

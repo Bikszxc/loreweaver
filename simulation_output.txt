@@ -1,0 +1,234 @@
+=== FULL EVENT LOG: 233 events ===
+[Tick 0] Viper | RUMOR_SPREAD [r_undercity]: Viper shared knowledge with an ally
+[Tick 0] Patch | RESOURCE_DEPLETED [r_wastes]: Patch harvested resources (yield: 14.9)
+[Tick 0] Kestrel the Fixer | ALLIANCE_FORMED → Zero Day [r_neondistrict]: Kestrel the Fixer forged an alliance with Zero Day
+[Tick 0] Dr. Elysium | KNOWLEDGE_DISCOVERED [r_downtown]: Dr. Elysium studied but found nothing new today
+[Tick 0] Ghost | MIGRATION [r_docks]: Ghost traveled from r_wastes to r_docks
+[Tick 0] Preacher Byte | FACTION_MEMBER_JOINED → Viper [r_undercity]: Preacher Byte failed to convince Viper — they remain skeptical
+[Tick 0] Nyx Shadowrunner | RUMOR_SPREAD [r_undercity]: Nyx Shadowrunner spread whispers about r_undercity through the region
+[Tick 0] Rex 'Ironjaw' Martinez | COMBAT_INITIATED → Dock District Hub [r_docks]: Rex 'Ironjaw' Martinez attacked Dock District Hub but was wounded and driven back
+[Tick 0] Zero Day | KNOWLEDGE_DISCOVERED [r_neondistrict]: Zero Day made a breakthrough discovery!
+[Tick 0] CEO Viktor Crane | CONSTRUCTION_COMPLETED [r_downtown]: CEO Viktor Crane invested in construction
+[Tick 0] Merchant Queen Xiao | RESOURCE_DEPLETED [r_neondistrict]: Merchant Queen Xiao harvested resources (yield: 9.7)
+[Tick 0] Rust | CONSTRUCTION_COMPLETED [r_wastes]: Rust invested in construction
+[Tick 1] Viper | RUMOR_SPREAD [r_undercity]: Viper shared knowledge with an ally
+[Tick 1] Patch | RESOURCE_DEPLETED [r_wastes]: Patch harvested resources (yield: 9.4)
+[Tick 1] Kestrel the Fixer | ALLIANCE_FORMED → Merchant Queen Xiao [r_neondistrict]: Kestrel the Fixer forged an alliance with Merchant Queen Xiao
+[Tick 1] Dr. Elysium | KNOWLEDGE_DISCOVERED [r_downtown]: Dr. Elysium made a breakthrough discovery!
+[Tick 1] Ghost | MIGRATION [r_downtown]: Ghost traveled from r_docks to r_downtown
+[Tick 1] Preacher Byte | FACTION_MEMBER_JOINED → Viper [r_undercity]: Preacher Byte failed to convince Viper — they remain skeptical
+[Tick 1] Nyx Shadowrunner | RUMOR_SPREAD [r_undercity]: Nyx Shadowrunner spread whispers about r_undercity through the region
+[Tick 1] Rex 'Ironjaw' Martinez | COMBAT_INITIATED → Dock District Hub [r_docks]: Rex 'Ironjaw' Martinez attacked Dock District Hub but was wounded and driven back
+[Tick 1] Zero Day | KNOWLEDGE_DISCOVERED [r_neondistrict]: Zero Day studied but found nothing new today
+[Tick 1] CEO Viktor Crane | CONSTRUCTION_COMPLETED [r_downtown]: CEO Viktor Crane invested in construction
+[Tick 1] Merchant Queen Xiao | RESOURCE_DEPLETED [r_neondistrict]: Merchant Queen Xiao harvested resources (yield: 12.5)
+[Tick 1] Rust | CONSTRUCTION_COMPLETED [r_wastes]: Rust invested in construction
+[Tick 2] Viper | RUMOR_SPREAD [r_undercity]: Viper shared knowledge with an ally
+[Tick 2] Patch | RESOURCE_DEPLETED [r_wastes]: Patch harvested resources (yield: 14.6)
+[Tick 2] Kestrel the Fixer | RUMOR_SPREAD → The Skeleton Key [r_neondistrict]: Kestrel the Fixer shared knowledge with an ally
+[Tick 2] Dr. Elysium | KNOWLEDGE_DISCOVERED [r_downtown]: Dr. Elysium studied but found nothing new today
+[Tick 2] Ghost | MIGRATION [r_docks]: Ghost traveled from r_downtown to r_docks
+[Tick 2] Preacher Byte | FACTION_MEMBER_JOINED → Viper [r_undercity]: Preacher Byte successfully recruited Viper to the cause
+[Tick 2] Nyx Shadowrunner | RUMOR_SPREAD [r_undercity]: Nyx Shadowrunner spread whispers about r_undercity through the region
+[Tick 2] Rex 'Ironjaw' Martinez | COMBAT_INITIATED → Dock District Hub [r_docks]: Rex 'Ironjaw' Martinez defeated Dock District Hub in combat and seized resources
+[Tick 2] Zero Day | KNOWLEDGE_DISCOVERED [r_neondistrict]: Zero Day made a breakthrough discovery!
+[Tick 2] CEO Viktor Crane | CONSTRUCTION_COMPLETED [r_downtown]: CEO Viktor Crane invested in construction
+[Tick 2] Merchant Queen Xiao | RESOURCE_DEPLETED [r_neondistrict]: Merchant Queen Xiao harvested resources (yield: 12.0)
+[Tick 2] Rust | CONSTRUCTION_COMPLETED [r_wastes]: Rust invested in construction
+[Tick 3] Viper | RUMOR_SPREAD [r_undercity]: Viper shared knowledge with an ally
+[Tick 3] Patch | RESOURCE_DEPLETED [r_wastes]: Patch harvested resources (yield: 9.0)
+[Tick 3] Kestrel the Fixer | RUMOR_SPREAD → The Skeleton Key [r_neondistrict]: Kestrel the Fixer shared knowledge with an ally
+[Tick 3] Dr. Elysium | KNOWLEDGE_DISCOVERED [r_downtown]: Dr. Elysium made a breakthrough discovery!
+[Tick 3] Ghost | MIGRATION [r_downtown]: Ghost traveled from r_docks to r_downtown
+[Tick 3] Preacher Byte | FACTION_MEMBER_JOINED → Nyx Shadowrunner [r_undercity]: Preacher Byte successfully recruited Nyx Shadowrunner to the cause
+[Tick 3] Nyx Shadowrunner | RUMOR_SPREAD [r_undercity]: Nyx Shadowrunner spread whispers about r_undercity through the region
+[Tick 3] Rex 'Ironjaw' Martinez | COMBAT_INITIATED → Dock District Hub [r_docks]: Rex 'Ironjaw' Martinez attacked Dock District Hub but was wounded and driven back
+[Tick 3] Zero Day | KNOWLEDGE_DISCOVERED [r_neondistrict]: Zero Day studied but found nothing new today
+[Tick 3] CEO Viktor Crane | CONSTRUCTION_COMPLETED [r_downtown]: CEO Viktor Crane invested in construction
+[Tick 3] Merchant Queen Xiao | RESOURCE_DEPLETED [r_neondistrict]: Merchant Queen Xiao harvested resources (yield: 7.9)
+[Tick 3] Rust | CONSTRUCTION_COMPLETED [r_wastes]: Rust invested in construction
+[Tick 4] Viper | RUMOR_SPREAD [r_undercity]: Viper shared knowledge with an ally
+[Tick 4] Patch | RESOURCE_DEPLETED [r_wastes]: Patch harvested resources (yield: 14.4)
+[Tick 4] Kestrel the Fixer | RUMOR_SPREAD → The Skeleton Key [r_neondistrict]: Kestrel the Fixer shared knowledge with an ally
+[Tick 4] Dr. Elysium | KNOWLEDGE_DISCOVERED [r_downtown]: Dr. Elysium studied but found nothing new today
+[Tick 4] Ghost | MIGRATION [r_docks]: Ghost traveled from r_downtown to r_docks
+[Tick 4] Preacher Byte | RUMOR_SPREAD [r_undercity]: Preacher Byte spread whispers about r_undercity through the region
+[Tick 4] Nyx Shadowrunner | RUMOR_SPREAD [r_undercity]: Nyx Shadowrunner spread whispers about r_undercity through the region
+[Tick 4] Rex 'Ironjaw' Martinez | COMBAT_INITIATED → Dock District Hub [r_docks]: Rex 'Ironjaw' Martinez defeated Dock District Hub in combat and seized resources
+[Tick 4] Zero Day | KNOWLEDGE_DISCOVERED [r_neondistrict]: Zero Day studied but found nothing new today
+[Tick 4] CEO Viktor Crane | CONSTRUCTION_COMPLETED [r_downtown]: CEO Viktor Crane invested in construction
+[Tick 4] Merchant Queen Xiao | RESOURCE_DEPLETED [r_neondistrict]: Merchant Queen Xiao harvested resources (yield: 11.6)
+[Tick 4] Rust | CONSTRUCTION_COMPLETED [r_wastes]: Rust invested in construction
+[Tick 4] World | WORLD_STATE_TRANSITION: The world shifts from NORMAL to WAR: threshold condition met
+[Tick 4] Dock District Hub | ENTITY_DEATH [r_docks]: Dock District Hub has perished
+[Tick 5] Viper | RUMOR_SPREAD [r_undercity]: Viper shared knowledge with an ally
+[Tick 5] Patch | RESOURCE_DEPLETED [r_wastes]: Patch harvested resources (yield: 11.3)
+[Tick 5] Kestrel the Fixer | RUMOR_SPREAD → The Skeleton Key [r_neondistrict]: Kestrel the Fixer shared knowledge with an ally
+[Tick 5] Dr. Elysium | KNOWLEDGE_DISCOVERED [r_downtown]: Dr. Elysium studied but found nothing new today
+[Tick 5] Ghost | MIGRATION [r_downtown]: Ghost traveled from r_docks to r_downtown
+[Tick 5] Preacher Byte | RUMOR_SPREAD [r_undercity]: Preacher Byte spread whispers about r_undercity through the region
+[Tick 5] Nyx Shadowrunner | RUMOR_SPREAD [r_undercity]: Nyx Shadowrunner spread whispers about r_undercity through the region
+[Tick 5] Rex 'Ironjaw' Martinez | COMBAT_INITIATED → Shipping Container Cache [r_docks]: Rex 'Ironjaw' Martinez defeated Shipping Container Cache in combat and seized resources
+[Tick 5] Zero Day | KNOWLEDGE_DISCOVERED [r_neondistrict]: Zero Day studied but found nothing new today
+[Tick 5] CEO Viktor Crane | CONSTRUCTION_COMPLETED [r_downtown]: CEO Viktor Crane invested in construction
+[Tick 5] Merchant Queen Xiao | RESOURCE_DEPLETED [r_neondistrict]: Merchant Queen Xiao harvested resources (yield: 8.6)
+[Tick 5] Rust | CONSTRUCTION_COMPLETED [r_wastes]: Rust invested in construction
+[Tick 6] Viper | RUMOR_SPREAD [r_undercity]: Viper shared knowledge with an ally
+[Tick 6] Patch | RESOURCE_DEPLETED [r_wastes]: Patch harvested resources (yield: 13.5)
+[Tick 6] Kestrel the Fixer | RUMOR_SPREAD → The Skeleton Key [r_neondistrict]: Kestrel the Fixer shared knowledge with an ally
+[Tick 6] Dr. Elysium | KNOWLEDGE_DISCOVERED [r_downtown]: Dr. Elysium studied but found nothing new today
+[Tick 6] Ghost | MIGRATION [r_docks]: Ghost traveled from r_downtown to r_docks
+[Tick 6] Preacher Byte | RUMOR_SPREAD [r_undercity]: Preacher Byte spread whispers about r_undercity through the region
+[Tick 6] Nyx Shadowrunner | RUMOR_SPREAD [r_undercity]: Nyx Shadowrunner spread whispers about r_undercity through the region
+[Tick 6] Rex 'Ironjaw' Martinez | COMBAT_INITIATED → Ghost [r_docks]: Rex 'Ironjaw' Martinez attacked Ghost but was wounded and driven back
+[Tick 6] Zero Day | KNOWLEDGE_DISCOVERED [r_neondistrict]: Zero Day studied but found nothing new today
+[Tick 6] CEO Viktor Crane | CONSTRUCTION_COMPLETED [r_downtown]: CEO Viktor Crane invested in construction
+[Tick 6] Merchant Queen Xiao | RESOURCE_DEPLETED [r_neondistrict]: Merchant Queen Xiao harvested resources (yield: 9.5)
+[Tick 6] Rust | CONSTRUCTION_COMPLETED [r_wastes]: Rust invested in construction
+[Tick 7] Viper | RUMOR_SPREAD [r_undercity]: Viper shared knowledge with an ally
+[Tick 7] Patch | RESOURCE_DEPLETED [r_wastes]: Patch harvested resources (yield: 10.9)
+[Tick 7] Kestrel the Fixer | RUMOR_SPREAD → The Skeleton Key [r_neondistrict]: Kestrel the Fixer shared knowledge with an ally
+[Tick 7] Dr. Elysium | KNOWLEDGE_DISCOVERED [r_downtown]: Dr. Elysium made a breakthrough discovery!
+[Tick 7] Ghost | MIGRATION [r_downtown]: Ghost traveled from r_docks to r_downtown
+[Tick 7] Preacher Byte | RUMOR_SPREAD [r_undercity]: Preacher Byte spread whispers about r_undercity through the region
+[Tick 7] Nyx Shadowrunner | RUMOR_SPREAD [r_undercity]: Nyx Shadowrunner spread whispers about r_undercity through the region
+[Tick 7] Rex 'Ironjaw' Martinez | COMBAT_INITIATED → Shipping Container Cache [r_docks]: Rex 'Ironjaw' Martinez defeated Shipping Container Cache in combat and seized resources
+[Tick 7] Zero Day | KNOWLEDGE_DISCOVERED [r_neondistrict]: Zero Day studied but found nothing new today
+[Tick 7] CEO Viktor Crane | CONSTRUCTION_COMPLETED [r_downtown]: CEO Viktor Crane invested in construction
+[Tick 7] Merchant Queen Xiao | RESOURCE_DEPLETED [r_neondistrict]: Merchant Queen Xiao harvested resources (yield: 7.1)
+[Tick 7] Rust | CONSTRUCTION_COMPLETED [r_wastes]: Rust invested in construction
+[Tick 8] Viper | RUMOR_SPREAD [r_undercity]: Viper shared knowledge with an ally
+[Tick 8] Patch | RESOURCE_DEPLETED [r_wastes]: Patch harvested resources (yield: 9.5)
+[Tick 8] Kestrel the Fixer | RUMOR_SPREAD → The Skeleton Key [r_neondistrict]: Kestrel the Fixer shared knowledge with an ally
+[Tick 8] Dr. Elysium | KNOWLEDGE_DISCOVERED [r_downtown]: Dr. Elysium made a breakthrough discovery!
+[Tick 8] Ghost | MIGRATION [r_docks]: Ghost traveled from r_downtown to r_docks
+[Tick 8] Preacher Byte | RUMOR_SPREAD [r_undercity]: Preacher Byte spread whispers about r_undercity through the region
+[Tick 8] Nyx Shadowrunner | RUMOR_SPREAD [r_undercity]: Nyx Shadowrunner spread whispers about r_undercity through the region
+[Tick 8] Rex 'Ironjaw' Martinez | COMBAT_INITIATED → Ghost [r_docks]: Rex 'Ironjaw' Martinez defeated Ghost in combat and seized resources
+[Tick 8] Zero Day | KNOWLEDGE_DISCOVERED [r_neondistrict]: Zero Day studied but found nothing new today
+[Tick 8] CEO Viktor Crane | CONSTRUCTION_COMPLETED [r_downtown]: CEO Viktor Crane invested in construction
+[Tick 8] Merchant Queen Xiao | RESOURCE_DEPLETED [r_neondistrict]: Merchant Queen Xiao harvested resources (yield: 5.2)
+[Tick 8] Rust | CONSTRUCTION_COMPLETED [r_wastes]: Rust invested in construction
+[Tick 9] Viper | RUMOR_SPREAD [r_undercity]: Viper shared knowledge with an ally
+[Tick 9] Patch | RESOURCE_DEPLETED [r_wastes]: Patch harvested resources (yield: 10.7)
+[Tick 9] Kestrel the Fixer | RUMOR_SPREAD → The Skeleton Key [r_neondistrict]: Kestrel the Fixer shared knowledge with an ally
+[Tick 9] Dr. Elysium | KNOWLEDGE_DISCOVERED [r_downtown]: Dr. Elysium made a breakthrough discovery!
+[Tick 9] Ghost | MIGRATION [r_downtown]: Ghost traveled from r_docks to r_downtown
+[Tick 9] Crane Tower | FAMINE_STARTED [r_downtown]: Crane Tower enters famine — population starving (5991 remain)
+[Tick 9] Preacher Byte | RUMOR_SPREAD [r_undercity]: Preacher Byte spread whispers about r_undercity through the region
+[Tick 9] Nyx Shadowrunner | RUMOR_SPREAD [r_undercity]: Nyx Shadowrunner spread whispers about r_undercity through the region
+[Tick 9] The Warren | FAMINE_STARTED [r_undercity]: The Warren enters famine — population starving (1201 remain)
+[Tick 9] Neon Bazaar | FAMINE_STARTED [r_neondistrict]: Neon Bazaar enters famine — population starving (2998 remain)
+[Tick 9] Rex 'Ironjaw' Martinez | COMBAT_INITIATED → Shipping Container Cache [r_docks]: Rex 'Ironjaw' Martinez defeated Shipping Container Cache in combat and seized resources
+[Tick 9] Zero Day | KNOWLEDGE_DISCOVERED [r_neondistrict]: Zero Day made a breakthrough discovery!
+[Tick 9] CEO Viktor Crane | CONSTRUCTION_COMPLETED [r_downtown]: CEO Viktor Crane invested in construction
+[Tick 9] Merchant Queen Xiao | RESOURCE_DEPLETED [r_neondistrict]: Merchant Queen Xiao harvested resources (yield: 5.9)
+[Tick 9] Rust | CONSTRUCTION_COMPLETED [r_wastes]: Rust invested in construction
+[Tick 10] Viper | RUMOR_SPREAD [r_undercity]: Viper shared knowledge with an ally
+[Tick 10] Patch | RESOURCE_DEPLETED [r_wastes]: Patch harvested resources (yield: 14.9)
+[Tick 10] Kestrel the Fixer | RUMOR_SPREAD → The Skeleton Key [r_neondistrict]: Kestrel the Fixer shared knowledge with an ally
+[Tick 10] Dr. Elysium | KNOWLEDGE_DISCOVERED [r_downtown]: Dr. Elysium made a breakthrough discovery!
+[Tick 10] Ghost | ENTITY_HEALED [r_downtown]: Ghost rested and recovered (fatigue -23)
+[Tick 10] Preacher Byte | RUMOR_SPREAD [r_undercity]: Preacher Byte spread whispers about r_undercity through the region
+[Tick 10] Nyx Shadowrunner | RUMOR_SPREAD [r_undercity]: Nyx Shadowrunner spread whispers about r_undercity through the region
+[Tick 10] Rex 'Ironjaw' Martinez | COMBAT_INITIATED → Shipping Container Cache [r_docks]: Rex 'Ironjaw' Martinez defeated Shipping Container Cache in combat and seized resources
+[Tick 10] Zero Day | KNOWLEDGE_DISCOVERED [r_neondistrict]: Zero Day made a breakthrough discovery!
+[Tick 10] CEO Viktor Crane | CONSTRUCTION_COMPLETED [r_downtown]: CEO Viktor Crane invested in construction
+[Tick 10] Merchant Queen Xiao | RESOURCE_DEPLETED [r_neondistrict]: Merchant Queen Xiao harvested resources (yield: 9.4)
+[Tick 10] Rust | CONSTRUCTION_COMPLETED [r_wastes]: Rust invested in construction
+[Tick 10] Ghost | ENTITY_DEATH [r_downtown]: Ghost has perished
+[Tick 11] Viper | RUMOR_SPREAD [r_undercity]: Viper shared knowledge with an ally
+[Tick 11] Patch | RESOURCE_DEPLETED [r_wastes]: Patch harvested resources (yield: 12.0)
+[Tick 11] Kestrel the Fixer | RUMOR_SPREAD → The Skeleton Key [r_neondistrict]: Kestrel the Fixer shared knowledge with an ally
+[Tick 11] Dr. Elysium | KNOWLEDGE_DISCOVERED [r_downtown]: Dr. Elysium studied but found nothing new today
+[Tick 11] Preacher Byte | RUMOR_SPREAD [r_undercity]: Preacher Byte spread whispers about r_undercity through the region
+[Tick 11] Nyx Shadowrunner | RUMOR_SPREAD [r_undercity]: Nyx Shadowrunner spread whispers about r_undercity through the region
+[Tick 11] Rex 'Ironjaw' Martinez | COMBAT_INITIATED → Shipping Container Cache [r_docks]: Rex 'Ironjaw' Martinez defeated Shipping Container Cache in combat and seized resources
+[Tick 11] Zero Day | KNOWLEDGE_DISCOVERED [r_neondistrict]: Zero Day studied but found nothing new today
+[Tick 11] CEO Viktor Crane | CONSTRUCTION_COMPLETED [r_downtown]: CEO Viktor Crane invested in construction
+[Tick 11] Merchant Queen Xiao | RESOURCE_DEPLETED [r_neondistrict]: Merchant Queen Xiao harvested resources (yield: 9.5)
+[Tick 11] Rust | CONSTRUCTION_COMPLETED [r_wastes]: Rust invested in construction
+[Tick 11] Rex 'Ironjaw' Martinez | ENTITY_DEATH [r_docks]: Rex 'Ironjaw' Martinez has perished
+[Tick 12] Viper | RUMOR_SPREAD [r_undercity]: Viper shared knowledge with an ally
+[Tick 12] Patch | RESOURCE_DEPLETED [r_wastes]: Patch harvested resources (yield: 6.3)
+[Tick 12] Kestrel the Fixer | RUMOR_SPREAD → The Skeleton Key [r_neondistrict]: Kestrel the Fixer shared knowledge with an ally
+[Tick 12] Dr. Elysium | KNOWLEDGE_DISCOVERED [r_downtown]: Dr. Elysium studied but found nothing new today
+[Tick 12] Preacher Byte | RUMOR_SPREAD [r_undercity]: Preacher Byte spread whispers about r_undercity through the region
+[Tick 12] Nyx Shadowrunner | RUMOR_SPREAD [r_undercity]: Nyx Shadowrunner spread whispers about r_undercity through the region
+[Tick 12] Zero Day | KNOWLEDGE_DISCOVERED [r_neondistrict]: Zero Day studied but found nothing new today
+[Tick 12] CEO Viktor Crane | CONSTRUCTION_COMPLETED [r_downtown]: CEO Viktor Crane invested in construction
+[Tick 12] Merchant Queen Xiao | RESOURCE_DEPLETED [r_neondistrict]: Merchant Queen Xiao harvested resources (yield: 7.3)
+[Tick 12] Rust | CONSTRUCTION_COMPLETED [r_wastes]: Rust invested in construction
+[Tick 13] Viper | RUMOR_SPREAD [r_undercity]: Viper shared knowledge with an ally
+[Tick 13] Patch | RESOURCE_DEPLETED [r_wastes]: Patch harvested resources (yield: 5.6)
+[Tick 13] Kestrel the Fixer | RUMOR_SPREAD → The Skeleton Key [r_neondistrict]: Kestrel the Fixer shared knowledge with an ally
+[Tick 13] Dr. Elysium | KNOWLEDGE_DISCOVERED [r_downtown]: Dr. Elysium studied but found nothing new today
+[Tick 13] Preacher Byte | RUMOR_SPREAD [r_undercity]: Preacher Byte spread whispers about r_undercity through the region
+[Tick 13] Nyx Shadowrunner | RUMOR_SPREAD [r_undercity]: Nyx Shadowrunner spread whispers about r_undercity through the region
+[Tick 13] Zero Day | KNOWLEDGE_DISCOVERED [r_neondistrict]: Zero Day made a breakthrough discovery!
+[Tick 13] CEO Viktor Crane | CONSTRUCTION_COMPLETED [r_downtown]: CEO Viktor Crane invested in construction
+[Tick 13] Merchant Queen Xiao | RESOURCE_DEPLETED [r_neondistrict]: Merchant Queen Xiao harvested resources (yield: 12.2)
+[Tick 13] Rust | CONSTRUCTION_COMPLETED [r_wastes]: Rust invested in construction
+[Tick 14] Viper | RUMOR_SPREAD [r_undercity]: Viper shared knowledge with an ally
+[Tick 14] Patch | RESOURCE_DEPLETED [r_wastes]: Patch harvested resources (yield: 14.6)
+[Tick 14] Kestrel the Fixer | RUMOR_SPREAD → The Skeleton Key [r_neondistrict]: Kestrel the Fixer shared knowledge with an ally
+[Tick 14] Dr. Elysium | KNOWLEDGE_DISCOVERED [r_downtown]: Dr. Elysium studied but found nothing new today
+[Tick 14] Preacher Byte | RUMOR_SPREAD [r_undercity]: Preacher Byte spread whispers about r_undercity through the region
+[Tick 14] Nyx Shadowrunner | RUMOR_SPREAD [r_undercity]: Nyx Shadowrunner spread whispers about r_undercity through the region
+[Tick 14] Zero Day | KNOWLEDGE_DISCOVERED [r_neondistrict]: Zero Day made a breakthrough discovery!
+[Tick 14] CEO Viktor Crane | CONSTRUCTION_COMPLETED [r_downtown]: CEO Viktor Crane invested in construction
+[Tick 14] Merchant Queen Xiao | RESOURCE_DEPLETED [r_neondistrict]: Merchant Queen Xiao harvested resources (yield: 8.5)
+[Tick 14] Rust | CONSTRUCTION_COMPLETED [r_wastes]: Rust invested in construction
+[Tick 15] Viper | RUMOR_SPREAD [r_undercity]: Viper shared knowledge with an ally
+[Tick 15] Patch | RESOURCE_DEPLETED [r_wastes]: Patch harvested resources (yield: 6.8)
+[Tick 15] Kestrel the Fixer | RUMOR_SPREAD → The Skeleton Key [r_neondistrict]: Kestrel the Fixer shared knowledge with an ally
+[Tick 15] Dr. Elysium | KNOWLEDGE_DISCOVERED [r_downtown]: Dr. Elysium studied but found nothing new today
+[Tick 15] Preacher Byte | RUMOR_SPREAD [r_undercity]: Preacher Byte spread whispers about r_undercity through the region
+[Tick 15] Nyx Shadowrunner | RUMOR_SPREAD [r_undercity]: Nyx Shadowrunner spread whispers about r_undercity through the region
+[Tick 15] Zero Day | CRIME_COMMITTED → Merchant Queen Xiao [r_neondistrict]: Zero Day stole intelligence undetected
+[Tick 15] CEO Viktor Crane | CONSTRUCTION_COMPLETED [r_downtown]: CEO Viktor Crane invested in construction
+[Tick 15] Merchant Queen Xiao | RESOURCE_DEPLETED [r_neondistrict]: Merchant Queen Xiao harvested resources (yield: 12.1)
+[Tick 15] Rust | CONSTRUCTION_COMPLETED [r_wastes]: Rust invested in construction
+[Tick 16] Viper | RUMOR_SPREAD [r_undercity]: Viper shared knowledge with an ally
+[Tick 16] Patch | RESOURCE_DEPLETED [r_wastes]: Patch harvested resources (yield: 9.7)
+[Tick 16] Kestrel the Fixer | RUMOR_SPREAD → The Skeleton Key [r_neondistrict]: Kestrel the Fixer shared knowledge with an ally
+[Tick 16] Dr. Elysium | KNOWLEDGE_DISCOVERED [r_downtown]: Dr. Elysium studied but found nothing new today
+[Tick 16] Preacher Byte | RUMOR_SPREAD [r_undercity]: Preacher Byte spread whispers about r_undercity through the region
+[Tick 16] Nyx Shadowrunner | RUMOR_SPREAD [r_undercity]: Nyx Shadowrunner spread whispers about r_undercity through the region
+[Tick 16] Zero Day | CRIME_COMMITTED → Merchant Queen Xiao [r_neondistrict]: Zero Day stole intelligence undetected
+[Tick 16] CEO Viktor Crane | CONSTRUCTION_COMPLETED [r_downtown]: CEO Viktor Crane invested in construction
+[Tick 16] Merchant Queen Xiao | RESOURCE_DEPLETED [r_neondistrict]: Merchant Queen Xiao harvested resources (yield: 14.4)
+[Tick 16] Rust | CONSTRUCTION_COMPLETED [r_wastes]: Rust invested in construction
+[Tick 17] Viper | RUMOR_SPREAD [r_undercity]: Viper shared knowledge with an ally
+[Tick 17] Patch | RESOURCE_DEPLETED [r_wastes]: Patch harvested resources (yield: 14.3)
+[Tick 17] Kestrel the Fixer | RUMOR_SPREAD → The Skeleton Key [r_neondistrict]: Kestrel the Fixer shared knowledge with an ally
+[Tick 17] Dr. Elysium | KNOWLEDGE_DISCOVERED [r_downtown]: Dr. Elysium studied but found nothing new today
+[Tick 17] Preacher Byte | RUMOR_SPREAD [r_undercity]: Preacher Byte spread whispers about r_undercity through the region
+[Tick 17] Nyx Shadowrunner | RUMOR_SPREAD [r_undercity]: Nyx Shadowrunner spread whispers about r_undercity through the region
+[Tick 17] Zero Day | CRIME_COMMITTED → Merchant Queen Xiao [r_neondistrict]: Zero Day stole intelligence undetected
+[Tick 17] CEO Viktor Crane | CONSTRUCTION_COMPLETED [r_downtown]: CEO Viktor Crane invested in construction
+[Tick 17] Merchant Queen Xiao | TRADE_COMPLETED → Zero Day [r_neondistrict]: Merchant Queen Xiao profited 0.1 from trade
+[Tick 17] Rust | CONSTRUCTION_COMPLETED [r_wastes]: Rust invested in construction
+[Tick 18] Viper | RUMOR_SPREAD [r_undercity]: Viper shared knowledge with an ally
+[Tick 18] Patch | RESOURCE_DEPLETED [r_wastes]: Patch harvested resources (yield: 11.7)
+[Tick 18] Kestrel the Fixer | RUMOR_SPREAD → The Skeleton Key [r_neondistrict]: Kestrel the Fixer shared knowledge with an ally
+[Tick 18] Dr. Elysium | KNOWLEDGE_DISCOVERED [r_downtown]: Dr. Elysium studied but found nothing new today
+[Tick 18] Preacher Byte | RUMOR_SPREAD [r_undercity]: Preacher Byte spread whispers about r_undercity through the region
+[Tick 18] Nyx Shadowrunner | RUMOR_SPREAD [r_undercity]: Nyx Shadowrunner spread whispers about r_undercity through the region
+[Tick 18] Zero Day | CRIME_COMMITTED → Merchant Queen Xiao [r_neondistrict]: Zero Day stole intelligence undetected
+[Tick 18] CEO Viktor Crane | CONSTRUCTION_COMPLETED [r_downtown]: CEO Viktor Crane invested in construction
+[Tick 18] Merchant Queen Xiao | TRADE_COMPLETED → Zero Day [r_neondistrict]: Merchant Queen Xiao profited 0.5 from trade
+[Tick 18] Rust | CONSTRUCTION_COMPLETED [r_wastes]: Rust invested in construction
+[Tick 19] Viper | RUMOR_SPREAD [r_undercity]: Viper shared knowledge with an ally
+[Tick 19] Patch | RESOURCE_DEPLETED [r_wastes]: Patch harvested resources (yield: 14.0)
+[Tick 19] Kestrel the Fixer | RUMOR_SPREAD → The Skeleton Key [r_neondistrict]: Kestrel the Fixer shared knowledge with an ally
+[Tick 19] Dr. Elysium | KNOWLEDGE_DISCOVERED [r_downtown]: Dr. Elysium studied but found nothing new today
+[Tick 19] Crane Tower | FAMINE_STARTED [r_downtown]: Crane Tower enters famine — population starving (3591 remain)
+[Tick 19] Preacher Byte | RUMOR_SPREAD [r_undercity]: Preacher Byte spread whispers about r_undercity through the region
+[Tick 19] Nyx Shadowrunner | RUMOR_SPREAD [r_undercity]: Nyx Shadowrunner spread whispers about r_undercity through the region
+[Tick 19] The Warren | FAMINE_STARTED [r_undercity]: The Warren enters famine — population starving (722 remain)
+[Tick 19] Neon Bazaar | FAMINE_STARTED [r_neondistrict]: Neon Bazaar enters famine — population starving (1799 remain)
+[Tick 19] Zero Day | CRIME_COMMITTED → Merchant Queen Xiao [r_neondistrict]: Zero Day was caught stealing and punished
+[Tick 19] CEO Viktor Crane | ENTITY_HEALED [r_downtown]: CEO Viktor Crane rested and recovered (fatigue -21)
+[Tick 19] Merchant Queen Xiao | TRADE_COMPLETED → Zero Day [r_neondistrict]: Merchant Queen Xiao profited 4.3 from trade
+[Tick 19] Rust | ENTITY_HEALED [r_wastes]: Rust rested and recovered (fatigue -18)
